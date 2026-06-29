@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ai-toolbox",
+    "title": "企业 AI 工具箱落地",
+    "description": "详细展示如何利用 Dify 和本地化部署为 GTM 团队构建专属大模型工作流，解决日常业务痛点。从零到一搭建部门级 AI Toolbox，实现知识库检索、智能问答、文档生成等核心能力。",
+    "category": "AI 架构",
+    "section": "产业化实践",
+    "icon": "Bot",
+    "tags": ["Dify", "Docker", "LLM", "RAG"]
+  },
+  {
+    "id": "automation-pipeline",
+    "title": "自动化链路设计",
+    "description": "展示业务流重构的系统架构图与节点流转图。基于 n8n 与多 Agent 协同，打通从需求输入到交付输出的全链路自动化，实现跨系统数据流转与智能决策。",
+    "category": "系统架构",
+    "section": "产业化实践",
+    "icon": "Workflow",
+    "tags": ["n8n", "Automation", "System Design"]
+  },
+  {
+    "id": "knowledge-base",
+    "title": "高可用业务知识库",
+    "description": "基于 RAG 架构搭建的企业级知识库系统，支持多源文档接入、智能分段、向量化检索与上下文增强生成，为业务团队提供精准、实时的知识支持。",
+    "category": "知识管理",
+    "section": "项目实践",
+    "icon": "Database",
+    "tags": ["RAG", "Vector DB", "Knowledge Graph"]
+  },
+  {
+    "id": "gtm-platform",
+    "title": "GTM 数字化平台",
+    "description": "为洲明科技国际 GTM 部门设计的数字化运营平台，整合市场洞察、渠道管理、项目追踪与数据分析，实现从策略制定到执行落地的闭环管理。",
+    "category": "业务系统",
+    "section": "项目实践",
+    "icon": "Globe",
+    "tags": ["GTM", "Digital Transformation", "Analytics"]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ai-thinking",
+    "title": "认知升级：如何培养真正的 AI 思维？",
+    "excerpt": "从材料科学的实验设计思维出发，探讨如何将系统探究与变量控制的方法论迁移至 AI 时代的问题解决中。",
+    "category": "AI大模型技术",
+    "date": "2026-06-15",
+    "readTime": "8 分钟",
+    "views": 1240,
+    "coverImage": "https://images.unsplash.com/photo-1677442136019-21780ec3993c?w=800&q=80",
+    "featured": true,
+    "tags": ["AI Thinking", "Cognitive Upgrade"]
+  },
+  {
+    "id": "n8n-dify-workflow",
+    "title": "自动化引擎：手把手教你搭建 n8n 和 Dify 工作流",
+    "excerpt": "从零开始构建你的第一个自动化工作流，涵盖触发器配置、节点串联、条件分支与错误处理的全流程实战。",
+    "category": "AI大模型技术",
+    "date": "2026-06-10",
+    "readTime": "12 分钟",
+    "views": 892,
+    "coverImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+    "featured": false,
+    "tags": ["n8n", "Dify", "Automation"]
+  },
+  {
+    "id": "rag-architecture",
+    "title": "RAG 架构拆解：如何搭建高可用的业务知识库？",
+    "excerpt": "深入解析检索增强生成（RAG）的核心组件，包括文档分块策略、嵌入模型选择、向量数据库优化与重排序机制。",
+    "category": "AI大模型技术",
+    "date": "2026-06-05",
+    "readTime": "15 分钟",
+    "views": 1567,
+    "coverImage": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80",
+    "featured": true,
+    "tags": ["RAG", "Vector DB", "Knowledge Base"]
+  },
+  {
+    "id": "first-website",
+    "title": "材料人跨界指南：如何设计并开发自己的第一个网站？",
+    "excerpt": "从域名注册到服务器配置，从设计原则到代码实现，一份专为非技术背景读者准备的完整建站指南。",
+    "category": "Web架构",
+    "date": "2026-05-28",
+    "readTime": "10 分钟",
+    "views": 734,
+    "coverImage": "https://images.unsplash.com/photo-1467232004104-605e897e2404?w=800&q=80",
+    "featured": false,
+    "tags": ["Web Dev", "Design", "Frontend"]
+  },
+  {
+    "id": "server-setup",
+    "title": "零基础运维：如何拥有并配置自己的服务器和域名？",
+    "excerpt": "手把手教你购买云服务器、配置 Nginx、申请 SSL 证书并部署你的第一个应用，迈出全栈开发的第一步。",
+    "category": "部署与运维",
+    "date": "2026-05-20",
+    "readTime": "11 分钟",
+    "views": 1023,
+    "coverImage": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+    "featured": false,
+    "tags": ["DevOps", "Server", "Nginx"]
+  },
+  {
+    "id": "docker-deploy",
+    "title": "Docker 实战：从镜像构建到容器编排的完整指南",
+    "excerpt": "系统讲解 Dockerfile 编写、多阶段构建、镜像优化与 docker-compose 编排，助你掌握现代化部署的核心技能。",
+    "category": "部署与运维",
+    "date": "2026-05-15",
+    "readTime": "14 分钟",
+    "views": 689,
+    "coverImage": "https://images.unsplash.com/photo-1605379399843-5870bc6f7854?w=800&q=80",
+    "featured": false,
+    "tags": ["Docker", "DevOps", "Deployment"]
+  }
+]

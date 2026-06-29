@@ -1,0 +1,75 @@
+[
+  {
+    "id": "academic-foundation",
+    "period": "2019 - 2023",
+    "title": "学术奠基期",
+    "subtitle": "本科阶段",
+    "milestones": [
+      {
+        "year": "2021",
+        "title": "全国大学生创新训练计划（国家级立项）",
+        "description": "《班茅基硬碳负极材料的制备及其储钠性能研究》",
+        "details": [
+          "展现本科期间极早的科研启蒙与严谨实验体系的建立",
+          "独立完成材料制备、表征与电化学测试全流程"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "industry-academia",
+    "period": "2023 - 2026",
+    "title": "产学研爆发期",
+    "subtitle": "南昌大学 · 硕士阶段",
+    "milestones": [
+      {
+        "year": "2024 - 2026",
+        "title": "硕士论文课题攻坚",
+        "description": "MoO₃/MoS₂ 异质结电化学研究与器件组装，完成磷酸铁锂全电池组装与全套测试",
+        "details": [
+          "系统研究异质结构筑对电化学性能的调控机制",
+          "独立完成从材料合成到器件集成的完整工艺链"
+        ]
+      },
+      {
+        "year": "2024",
+        "title": "SCI 国际期刊论文发表",
+        "description": "Nitrogen-Doped Carbon Nanofibers as Free-Standing and Binder Free Anode Materials for Lithium-Ion Batteries（JCR 二区）",
+        "details": [
+          "以第一作者身份发表高水平 SCI 论文",
+          "研究成果获国际同行评审认可"
+        ]
+      },
+      {
+        "year": "2024 - 2025",
+        "title": "导热 PI 薄膜批量制备中试产线落地",
+        "description": "制备出高韧性、导热系数达 1600 W/(m·K) 的石墨膜，主导中试线平台搭建与工艺参数调试",
+        "details": [
+          "主导中试线平台搭建与工艺参数调试",
+          "实现从实验室到工业量产的跨越"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "system-leap",
+    "period": "2026.05 - 至今",
+    "title": "系统跃迁期",
+    "subtitle": "解决方案工程师",
+    "accentColor": "#38d3ff",
+    "milestones": [
+      {
+        "year": "2026.05",
+        "title": "洲明科技 · 国际 GTM 部门",
+        "description": "AI 思维重塑与业务赋能。将材料科学中的「系统探究与变量控制」思维，平移升维至复杂的商业与技术系统中。",
+        "tags": ["AI 工作流架构", "系统提效"],
+        "details": [
+          "深度拥抱大语言模型与多 Agent 协同",
+          "基于 Docker 与 Dify 等现代化工具链，从零到一主导完成了部门级本地 AI Toolbox 与知识库的搭建",
+          "精准赋能中游平台（洲明分销）与下游渠道品牌（蓝普 / Lampro）",
+          "通过 AI 工作流的引入与系统架构的梳理，大幅推动了跨环节的业务流自动化与决策提效"
+        ]
+      }
+    ]
+  }
+]
